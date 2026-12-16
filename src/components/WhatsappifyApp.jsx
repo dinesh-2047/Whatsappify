@@ -211,29 +211,28 @@ export default function WhatsappifyApp() {
             <div className="container hero-wrap">
               <div className="hero-grid">
                 <div className="hero-copy">
-                  <div className="hero-kicker">100% Client-Side WhatsApp Viewer & PDF Studio</div>
+                  <div className="hero-kicker">Free · Client-Side · No Sign-Up</div>
                   <h1 className="hero-title">
-                    Read your exported WhatsApp chats the way they were meant to look.
+                    View exported WhatsApp chats and save clean PDFs.
                   </h1>
                   <p className="hero-desc">
-                    Turn messy <code>.zip</code> and <code>.txt</code> WhatsApp chat
-                    exports into an authentic, searchable WhatsApp conversation with
-                    inline photos and voice notes — then save an accurate, multi-page PDF.
-                    No account, no upload, completely free.
+                    Drop a WhatsApp <code>.zip</code> or <code>.txt</code> export to read
+                    messages with inline media, then save a multi-page PDF. Everything
+                    stays in your browser.
                   </p>
 
                   <div className="hero-specs">
                     <div className="spec-item">
                       <span className="spec-dot" />
-                      <span>Supports iOS & Android .zip exports</span>
+                      <span>iOS & Android .zip</span>
                     </div>
                     <div className="spec-item">
                       <span className="spec-dot" />
-                      <span>Vector PDF export (A4 & Letter)</span>
+                      <span>Multi-page PDF</span>
                     </div>
                     <div className="spec-item">
                       <span className="spec-dot" />
-                      <span>Zero files leave your browser</span>
+                      <span>Zero server uploads</span>
                     </div>
                   </div>
                 </div>
